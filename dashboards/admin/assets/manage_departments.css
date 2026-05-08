@@ -1,0 +1,237 @@
+/* =====================================================
+PAGE HEADER
+===================================================== */
+
+.page-header {
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    padding: 18px 22px;
+
+    border: 1px solid #E1E8F0;
+
+}
+
+.page-header h2 {
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    margin-bottom: 4px;
+
+    color: #1C2A39;
+
+}
+
+.page-header p {
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+    color: #6B7A8F;
+
+}
+
+
+
+/* =====================================================
+ADD BUTTON
+===================================================== */
+
+.page-header .btn-primary {
+
+    background: #0B3C5D;
+
+    border: none;
+
+    padding: 9px 16px;
+
+    font-weight: 500;
+
+}
+
+.page-header .btn-primary:hover {
+
+    background: #06283D;
+
+}
+
+
+
+/* =====================================================
+TABLE CARD
+===================================================== */
+
+.department-table-card {
+
+    border-radius: 12px;
+
+    border: 1px solid #E1E8F0;
+
+    overflow: hidden;
+
+}
+
+
+
+/* =====================================================
+TABLE
+===================================================== */
+
+.table {
+
+    margin-bottom: 0;
+
+}
+
+.table thead {
+
+    background: #F4F7FB;
+
+}
+
+.table thead th {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+}
+
+.table tbody td {
+
+    font-size: 14px;
+
+    vertical-align: middle;
+
+}
+
+
+
+/* Row Hover */
+
+.table-hover tbody tr:hover {
+
+    background: #F9FBFD;
+
+}
+
+
+
+/* =====================================================
+BADGE STYLE
+===================================================== */
+
+.badge {
+
+    font-size: 12px;
+
+    padding: 6px 10px;
+
+}
+
+
+
+/* =====================================================
+ACTION BUTTONS
+===================================================== */
+
+.btn-warning {
+
+    background: #FFC107;
+
+    border: none;
+
+}
+
+.btn-warning:hover {
+
+    background: #e0a800;
+
+}
+
+.btn-danger {
+
+    border: none;
+
+}
+
+
+
+/* =====================================================
+MODAL
+===================================================== */
+
+.modal-content {
+
+    border-radius: 12px;
+
+}
+
+.modal-header {
+
+    border-bottom: 1px solid #E1E8F0;
+
+}
+
+.modal-footer {
+
+    border-top: 1px solid #E1E8F0;
+
+}
+
+
+
+/* =====================================================
+MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+.page-header {
+
+    text-align: left;
+
+}
+
+
+.page-header h2 {
+
+    font-size: 18px;
+
+}
+
+
+.page-header p {
+
+    font-size: 13px;
+
+}
+
+
+/* Table scroll improvement */
+
+.table-responsive {
+
+    border-radius: 10px;
+
+}
+
+
+/* Buttons scale */
+
+.btn-sm {
+
+    padding: 5px 8px;
+
+}
+
+
+}

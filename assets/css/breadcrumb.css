@@ -1,0 +1,244 @@
+/* =====================================================
+BREADCRUMB WRAPPER (MODERN CARD STYLE)
+===================================================== */
+
+.breadcrumb-wrapper {
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border: 1px solid #E1E8F0;
+
+    border-radius: 14px;
+
+    padding: 12px 18px;
+
+    margin-bottom: 18px;
+
+    box-shadow:
+        0 6px 16px rgba(0,0,0,0.05);
+
+    animation: fadeSlide 0.4s ease;
+
+}
+
+
+
+/* =====================================================
+BREADCRUMB LIST
+===================================================== */
+
+.breadcrumb {
+
+    margin-bottom: 0;
+
+    background: transparent;
+
+    flex-wrap: wrap;
+
+    gap: 4px;
+
+}
+
+
+
+/* =====================================================
+BREADCRUMB ITEMS
+===================================================== */
+
+.breadcrumb-item {
+
+    font-size: 14px;
+
+    color: #6B7A8F;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+
+/* =====================================================
+BREADCRUMB LINKS (PILL STYLE)
+===================================================== */
+
+.breadcrumb-item a {
+
+    text-decoration: none;
+
+    color: #2563eb;
+
+    font-weight: 500;
+
+    padding: 5px 10px;
+
+    border-radius: 8px;
+
+    transition: 0.25s ease;
+
+}
+
+
+
+/* Hover */
+
+.breadcrumb-item a:hover {
+
+    background: rgba(37,99,235,0.08);
+
+    color: #1e40af;
+
+    transform: translateY(-1px);
+
+}
+
+
+
+/* =====================================================
+ACTIVE PAGE
+===================================================== */
+
+.breadcrumb-item.active {
+
+    color: #1C2A39;
+
+    font-weight: 600;
+
+    background: rgba(37,99,235,0.08);
+
+    padding: 5px 10px;
+
+    border-radius: 8px;
+
+}
+
+
+
+/* =====================================================
+DIVIDER STYLE
+===================================================== */
+
+.breadcrumb-item + .breadcrumb-item::before {
+
+    content: "›";
+
+    font-size: 16px;
+
+    color: #94a3b8;
+
+    margin: 0 6px;
+
+}
+
+
+
+/* =====================================================
+ICON STYLING
+===================================================== */
+
+.breadcrumb i {
+
+    margin-right: 6px;
+
+    color: #2563eb;
+
+}
+
+
+
+/* =====================================================
+ENTRY ANIMATION
+===================================================== */
+
+@keyframes fadeSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* =====================================================
+MOBILE OPTIMIZATION
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+
+.breadcrumb-wrapper {
+
+    padding: 10px 14px;
+
+}
+
+
+
+.breadcrumb-item {
+
+    font-size: 13px;
+
+}
+
+
+
+/* Allow wrapping */
+
+.breadcrumb {
+
+    flex-wrap: wrap;
+
+}
+
+
+
+}
+
+
+
+/* =====================================================
+SMALL MOBILE DEVICES
+===================================================== */
+
+@media (max-width: 480px) {
+
+
+
+.breadcrumb-item {
+
+    font-size: 12.5px;
+
+}
+
+
+
+.breadcrumb-item a,
+
+.breadcrumb-item.active {
+
+    padding: 4px 8px;
+
+}
+
+
+
+}

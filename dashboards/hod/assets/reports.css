@@ -1,0 +1,319 @@
+/* ======================================
+HOD REPORTS PAGE
+====================================== */
+
+.hod-reports-page {
+
+    padding-top: 10px;
+
+    animation: fadeSlide 0.4s ease;
+
+}
+
+
+
+/* ======================================
+PAGE HEADER
+====================================== */
+
+.hod-reports-page .page-header {
+
+    margin-bottom: 22px;
+
+}
+
+.hod-reports-page .page-header h2 {
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.hod-reports-page .page-header p {
+
+    font-size: 14px;
+
+    color: #64748b;
+
+}
+
+
+
+/* ======================================
+STAT CARDS
+====================================== */
+
+.stats-card {
+
+    border-radius: 16px;
+
+    padding: 18px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border: 1px solid #e2e8f0;
+
+    transition: 0.3s ease;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+/* Hover Animation */
+
+.stats-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+
+        0 12px 28px rgba(0,0,0,0.08);
+
+}
+
+
+
+/* Numbers */
+
+.stats-card h4 {
+
+    font-size: 26px;
+
+    font-weight: 700;
+
+    margin-bottom: 6px;
+
+    color: #0f172a;
+
+}
+
+
+
+/* Labels */
+
+.stats-card span {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #64748b;
+
+}
+
+
+
+/* ======================================
+STATUS COLORS
+====================================== */
+
+.stats-card.pending {
+
+    border-left: 6px solid #f59e0b;
+
+}
+
+.stats-card.approved {
+
+    border-left: 6px solid #3b82f6;
+
+}
+
+.stats-card.returned {
+
+    border-left: 6px solid #f97316;
+
+}
+
+.stats-card.rejected {
+
+    border-left: 6px solid #ef4444;
+
+}
+
+.stats-card.closed {
+
+    border-left: 6px solid #22c55e;
+
+}
+
+
+
+/* ======================================
+CHART CONTAINER
+====================================== */
+
+.hod-reports-page .card {
+
+    border-radius: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f9fafb
+    );
+
+    box-shadow:
+
+        0 12px 28px rgba(0,0,0,0.06);
+
+}
+
+
+
+/* Chart Padding */
+
+.hod-reports-page .card-body {
+
+    padding: 25px;
+
+}
+
+
+
+/* ======================================
+ANIMATION
+====================================== */
+
+@keyframes fadeSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(12px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* ======================================
+TABLET VIEW
+====================================== */
+
+@media (max-width: 1024px) {
+
+.stats-card h4 {
+
+    font-size: 24px;
+
+}
+
+}
+
+
+
+/* ======================================
+MOBILE VIEW
+====================================== */
+
+@media (max-width: 768px) {
+
+
+
+.hod-reports-page {
+
+    padding-left: 10px;
+
+    padding-right: 10px;
+
+}
+
+
+
+/* Smaller stat numbers */
+
+.stats-card h4 {
+
+    font-size: 22px;
+
+}
+
+
+
+/* Reduce padding */
+
+.stats-card {
+
+    padding: 16px;
+
+}
+
+
+
+/* Chart spacing */
+
+.hod-reports-page .card-body {
+
+    padding: 18px;
+
+}
+
+
+
+}
+
+
+
+/* ======================================
+SMALL MOBILE DEVICES
+====================================== */
+
+@media (max-width: 480px) {
+
+
+
+.stats-card h4 {
+
+    font-size: 20px;
+
+}
+
+
+
+.stats-card span {
+
+    font-size: 12px;
+
+}
+
+
+
+.hod-reports-page .card-body {
+
+    padding: 16px;
+
+}
+
+
+
+}

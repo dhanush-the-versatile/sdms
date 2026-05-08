@@ -1,0 +1,327 @@
+/* =====================================================
+ADMIN DASHBOARD BASE
+===================================================== */
+
+.admin-dashboard {
+
+    padding-top: 10px;
+
+}
+
+
+
+/* =====================================================
+PAGE HEADER
+===================================================== */
+
+.dashboard-header {
+
+    margin-bottom: 25px;
+
+}
+
+.dashboard-title {
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+    margin-bottom: 5px;
+
+}
+
+.dashboard-subtitle {
+
+    color: #6B7A8F;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =====================================================
+STATS CARDS
+===================================================== */
+
+.stats-card {
+
+    display: flex;
+
+    align-items: center;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    padding: 18px 20px;
+
+    border: 1px solid #E1E8F0;
+
+    transition: 0.25s ease;
+
+    height: 100%;
+
+}
+
+.stats-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+
+}
+
+
+/* Stats Icon */
+
+.stats-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #E9F2FA;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+
+    color: #328CC1;
+
+    margin-right: 14px;
+
+}
+
+
+/* Stats Info */
+
+.stats-info h4 {
+
+    margin: 0;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+}
+
+.stats-info span {
+
+    font-size: 13px;
+
+    color: #6B7A8F;
+
+}
+
+
+
+/* =====================================================
+NAVIGATION CARD GRID
+===================================================== */
+
+.dashboard-cards {
+
+    margin-top: 10px;
+
+}
+
+
+/* Vertical spacing fix */
+
+.dashboard-cards > div {
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* =====================================================
+NAVIGATION CARD
+===================================================== */
+
+.dashboard-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    padding: 24px;
+
+    text-decoration: none;
+
+    border: 1px solid #E1E8F0;
+
+    transition: 0.25s ease;
+
+    height: 100%;
+
+    width: 100%;
+
+}
+
+
+/* Hover Effect */
+
+.dashboard-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+
+    border-color: #328CC1;
+
+}
+
+
+
+/* =====================================================
+CARD ICON
+===================================================== */
+
+.card-icon {
+
+    font-size: 32px;
+
+    color: #328CC1;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* =====================================================
+CARD TITLE
+===================================================== */
+
+.card-title {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+}
+
+
+
+/* =====================================================
+CARD DESCRIPTION
+===================================================== */
+
+.card-desc {
+
+    font-size: 13px;
+
+    color: #6B7A8F;
+
+    margin-top: 6px;
+
+}
+
+
+
+/* =====================================================
+MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+/* Stats Cards */
+
+.stats-card {
+
+    padding: 14px 16px;
+
+}
+
+.stats-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    font-size: 18px;
+
+}
+
+.stats-info h4 {
+
+    font-size: 18px;
+
+}
+
+
+/* Navigation Cards */
+
+.dashboard-card {
+
+    padding: 18px;
+
+}
+
+
+/* Icon Resize */
+
+.card-icon {
+
+    font-size: 28px;
+
+}
+
+
+/* Text Resize */
+
+.card-title {
+
+    font-size: 15px;
+
+}
+
+.card-desc {
+
+    font-size: 12.5px;
+
+}
+
+}
+
+
+
+/* =====================================================
+TABLET RESPONSIVENESS
+===================================================== */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+.dashboard-card {
+
+    padding: 20px;
+
+}
+
+.stats-card {
+
+    padding: 16px 18px;
+
+}
+
+}

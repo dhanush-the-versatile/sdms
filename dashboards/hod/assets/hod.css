@@ -1,0 +1,462 @@
+/* ======================================
+HOD DASHBOARD BASE
+====================================== */
+
+.hod-dashboard {
+
+    padding-top: 10px;
+
+    animation: fadeSlide 0.4s ease;
+
+}
+
+
+
+/* ======================================
+PAGE HEADER
+====================================== */
+
+.page-header {
+
+    margin-bottom: 22px;
+
+}
+
+.page-header h2 {
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    margin-bottom: 4px;
+
+}
+
+.page-header p {
+
+    font-size: 14px;
+
+    color: #64748b;
+
+}
+
+
+
+/* ======================================
+STAT CARDS
+====================================== */
+
+.stats-card {
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border-radius: 18px;
+
+    padding: 22px;
+
+    border: 1px solid #E1E8F0;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+/* Hover Animation */
+
+.stats-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 14px 30px rgba(0,0,0,0.12);
+
+}
+
+
+
+/* Status Left Border */
+
+.stats-card.pending {
+
+    border-left: 6px solid #f59e0b;
+
+}
+
+.stats-card.approved {
+
+    border-left: 6px solid #3b82f6;
+
+}
+
+.stats-card.returned {
+
+    border-left: 6px solid #f97316;
+
+}
+
+.stats-card.rejected {
+
+    border-left: 6px solid #ef4444;
+
+}
+
+
+
+/* Icon */
+
+.stats-icon {
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+
+    color: #2563eb;
+
+}
+
+
+
+/* Number */
+
+.stats-card h4 {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 5px;
+
+    color: #0f172a;
+
+}
+
+
+
+/* Label */
+
+.stats-card span {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+}
+
+
+
+/* ======================================
+DASHBOARD ACTION CARDS
+====================================== */
+
+.dashboard-card {
+
+    display: block;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f1f5f9
+    );
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    border: 1px solid #E1E8F0;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+    height: 100%;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+/* Hover */
+
+.dashboard-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 18px 38px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* Icon */
+
+.dashboard-card .card-icon {
+
+    font-size: 32px;
+
+    color: #2563eb;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+/* Title */
+
+.dashboard-card h5 {
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 6px;
+
+    color: #0f172a;
+
+}
+
+
+
+/* Description */
+
+.dashboard-card p {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+}
+
+
+
+/* ======================================
+TABLE STYLE
+====================================== */
+
+.table {
+
+    font-size: 14px;
+
+}
+
+.table thead th {
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    background: linear-gradient(
+        135deg,
+        #f1f5f9,
+        #e2e8f0
+    );
+
+}
+
+.table tbody tr {
+
+    transition: 0.25s ease;
+
+}
+
+.table tbody tr:hover {
+
+    background: #f8fafc;
+
+}
+
+
+
+/* ======================================
+BADGES
+====================================== */
+
+.badge {
+
+    font-size: 12px;
+
+    padding: 6px 12px;
+
+    border-radius: 8px;
+
+}
+
+
+
+/* ======================================
+BUTTON STYLE
+====================================== */
+
+.btn {
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    transition: 0.25s ease;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-1px);
+
+}
+
+
+
+/* ======================================
+MODAL STYLE
+====================================== */
+
+.modal-content {
+
+    border-radius: 18px;
+
+    border: none;
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.18);
+
+}
+
+.modal-header {
+
+    border-bottom: 1px solid #e5e7eb;
+
+    background: linear-gradient(
+        135deg,
+        #f8fafc,
+        #f1f5f9
+    );
+
+}
+
+
+
+/* ======================================
+ANIMATION
+====================================== */
+
+@keyframes fadeSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* ======================================
+MOBILE RESPONSIVENESS
+====================================== */
+
+@media (max-width: 768px) {
+
+
+
+.stats-card {
+
+    padding: 16px;
+
+}
+
+
+
+.dashboard-card {
+
+    padding: 18px;
+
+}
+
+
+
+.stats-icon {
+
+    font-size: 26px;
+
+}
+
+
+
+.dashboard-card .card-icon {
+
+    font-size: 28px;
+
+}
+
+
+
+.page-header {
+
+    margin-bottom: 16px;
+
+}
+
+
+
+}
+
+
+
+/* ======================================
+SMALL MOBILE DEVICES
+====================================== */
+
+@media (max-width: 480px) {
+
+
+
+.stats-card h4 {
+
+    font-size: 20px;
+
+}
+
+
+
+.dashboard-card h5 {
+
+    font-size: 15px;
+
+}
+
+
+
+.dashboard-card p {
+
+    font-size: 12px;
+
+}
+
+
+
+}

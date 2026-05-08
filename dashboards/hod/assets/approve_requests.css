@@ -1,0 +1,396 @@
+/* ======================================
+APPROVE REQUESTS PAGE
+====================================== */
+
+.approve-requests-page {
+
+    padding-top: 8px;
+
+    animation: fadeSlide 0.4s ease;
+
+}
+
+
+
+/* ======================================
+CARD CONTAINER
+====================================== */
+
+.approve-requests-page .card {
+
+    border-radius: 18px;
+
+    border: 1px solid #E1E8F0;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    box-shadow:
+        0 10px 26px rgba(0,0,0,0.06);
+
+}
+
+
+
+/* ======================================
+TABLE STYLE
+====================================== */
+
+.approve-requests-page .table {
+
+    font-size: 14px;
+
+}
+
+
+
+/* Header */
+
+.approve-requests-page .table thead th {
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    background: linear-gradient(
+        135deg,
+        #f1f5f9,
+        #e2e8f0
+    );
+
+}
+
+
+
+/* Row Hover */
+
+.approve-requests-page .table tbody tr {
+
+    transition: 0.25s ease;
+
+}
+
+
+
+.approve-requests-page .table tbody tr:hover {
+
+    background: #f8fafc;
+
+    transform: scale(1.002);
+
+}
+
+
+
+/* ======================================
+STATUS BADGE
+====================================== */
+
+.approve-requests-page .badge {
+
+    font-size: 12px;
+
+    padding: 6px 12px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+}
+
+
+
+/* Pending Highlight */
+
+.badge.bg-warning {
+
+    background: linear-gradient(
+        135deg,
+        #f59e0b,
+        #d97706
+    ) !important;
+
+}
+
+
+
+/* ======================================
+ACTION BUTTON
+====================================== */
+
+.approve-requests-page .btn-primary {
+
+    border-radius: 10px;
+
+    padding: 6px 10px;
+
+    transition: 0.25s ease;
+
+}
+
+
+
+.approve-requests-page .btn-primary:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(59,130,246,0.25);
+
+}
+
+
+
+/* ======================================
+MODAL STYLE
+====================================== */
+
+.modal-content {
+
+    border-radius: 18px;
+
+    border: none;
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.18);
+
+}
+
+
+
+.modal-header {
+
+    background: linear-gradient(
+        135deg,
+        #f8fafc,
+        #f1f5f9
+    );
+
+    border-bottom: 1px solid #e5e7eb;
+
+}
+
+
+
+/* Modal Title */
+
+.modal-header h5 {
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+}
+
+
+
+/* Modal Body */
+
+.modal-body p {
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+
+}
+
+
+
+/* ======================================
+REMARKS TEXTAREA
+====================================== */
+
+textarea.form-control {
+
+    border-radius: 10px;
+
+    border: 1px solid #dbe2ea;
+
+    transition: 0.2s ease;
+
+}
+
+
+
+textarea.form-control:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 0.15rem rgba(37,99,235,0.15);
+
+}
+
+
+
+/* ======================================
+MODAL BUTTONS
+====================================== */
+
+.modal-footer .btn {
+
+    border-radius: 10px;
+
+    padding: 8px 16px;
+
+    font-weight: 600;
+
+    transition: 0.25s ease;
+
+}
+
+
+
+/* Approve */
+
+.btn-success:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(34,197,94,0.3);
+
+}
+
+
+
+/* Return */
+
+.btn-warning:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(245,158,11,0.3);
+
+}
+
+
+
+/* Reject */
+
+.btn-danger:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(239,68,68,0.3);
+
+}
+
+
+
+/* ======================================
+EMPTY STATE
+====================================== */
+
+.text-muted {
+
+    font-size: 14px;
+
+}
+
+
+
+/* ======================================
+ANIMATION
+====================================== */
+
+@keyframes fadeSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* ======================================
+MOBILE RESPONSIVENESS
+====================================== */
+
+@media (max-width: 768px) {
+
+
+
+.approve-requests-page .table {
+
+    font-size: 13px;
+
+}
+
+
+
+/* Modal spacing */
+
+.modal-dialog {
+
+    margin: 12px;
+
+}
+
+
+
+textarea.form-control {
+
+    font-size: 13px;
+
+}
+
+
+
+}
+
+
+
+/* ======================================
+SMALL MOBILE DEVICES
+====================================== */
+
+@media (max-width: 480px) {
+
+
+
+.approve-requests-page .table {
+
+    font-size: 12.5px;
+
+}
+
+
+
+.modal-body p {
+
+    font-size: 13px;
+
+}
+
+
+
+.modal-footer .btn {
+
+    width: 100%;
+
+    margin-bottom: 6px;
+
+}
+
+
+
+}

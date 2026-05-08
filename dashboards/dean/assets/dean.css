@@ -1,0 +1,299 @@
+/* ======================================
+DEAN DASHBOARD BASE
+====================================== */
+
+.dean-dashboard {
+
+    padding-top: 10px;
+
+}
+
+/* ======================================
+PAGE HEADER
+====================================== */
+
+.page-header {
+
+    margin-bottom: 22px;
+
+}
+
+.page-header h2 {
+
+    font-weight: 700;
+
+    color: #0f172a;
+
+    margin-bottom: 4px;
+
+    letter-spacing: 0.3px;
+
+}
+
+.page-header p {
+
+    font-size: 14px;
+
+    color: #64748b;
+
+}
+
+/* ======================================
+STATS CARDS
+====================================== */
+
+.stats-card {
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border-radius: 14px;
+
+    padding: 22px;
+
+    border: 1px solid #e2e8f0;
+
+    text-align: center;
+
+    transition: all 0.25s ease;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+/* Hover Animation */
+
+.stats-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+
+        0 14px 28px rgba(0,0,0,0.08);
+
+}
+
+/* Icon */
+
+.stats-icon {
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+
+    color: #2563eb;
+
+}
+
+/* Number */
+
+.stats-card h4 {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 4px;
+
+    color: #0f172a;
+
+}
+
+/* Label */
+
+.stats-card span {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+}
+
+/* Status Borders */
+
+.stats-card.pending {
+
+    border-left: 5px solid #f59e0b;
+
+}
+
+.stats-card.approved {
+
+    border-left: 5px solid #22c55e;
+
+}
+
+.stats-card.closed {
+
+    border-left: 5px solid #ef4444;
+
+}
+
+/* ======================================
+DASHBOARD ACTION CARDS
+====================================== */
+
+.dashboard-card {
+
+    display: block;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f1f5f9
+    );
+
+    border-radius: 14px;
+
+    padding: 24px;
+
+    border: 1px solid #e2e8f0;
+
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+
+    height: 100%;
+
+}
+
+/* Hover */
+
+.dashboard-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+
+        0 18px 35px rgba(0,0,0,0.08);
+
+    border-color: #2563eb;
+
+}
+
+/* Card Icon */
+
+.dashboard-card .card-icon {
+
+    font-size: 32px;
+
+    color: #2563eb;
+
+    margin-bottom: 12px;
+
+}
+
+/* Title */
+
+.dashboard-card h5 {
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    margin-bottom: 6px;
+
+    color: #0f172a;
+
+}
+
+/* Description */
+
+.dashboard-card p {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+}
+
+/* ======================================
+TABLE STYLE
+====================================== */
+
+.table {
+
+    font-size: 14px;
+
+}
+
+.table thead th {
+
+    font-weight: 700;
+
+    background: #f8fafc;
+
+}
+
+.table tbody tr {
+
+    transition: 0.2s ease;
+
+}
+
+.table tbody tr:hover {
+
+    background: #f1f5f9;
+
+}
+
+/* ======================================
+BUTTON STYLE
+====================================== */
+
+.btn {
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-1px);
+
+}
+
+/* ======================================
+CARD STYLE
+====================================== */
+
+.card {
+
+    border-radius: 14px;
+
+    border: 1px solid #e2e8f0;
+
+}
+
+/* ======================================
+RESPONSIVE DESIGN
+====================================== */
+
+@media (max-width: 768px) {
+
+.dashboard-card {
+
+    padding: 18px;
+
+}
+
+.stats-card {
+
+    padding: 18px;
+
+}
+
+.table {
+
+    font-size: 13px;
+
+}
+
+}

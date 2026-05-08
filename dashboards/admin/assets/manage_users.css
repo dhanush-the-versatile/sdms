@@ -1,0 +1,251 @@
+/* =====================================================
+PAGE HEADER
+===================================================== */
+
+.manage-users .page-header {
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    padding: 18px 22px;
+
+    border: 1px solid #E1E8F0;
+
+}
+
+
+
+/* Header Title */
+
+.manage-users h2 {
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    margin-bottom: 4px;
+
+    color: #1C2A39;
+
+}
+
+
+
+/* Subtitle */
+
+.manage-users p {
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+    color: #6B7A8F;
+
+}
+
+
+
+/* =====================================================
+ADD USER BUTTON
+===================================================== */
+
+.manage-users .btn-primary {
+
+    background: #0B3C5D;
+
+    border: none;
+
+    padding: 9px 16px;
+
+    font-weight: 500;
+
+}
+
+.manage-users .btn-primary:hover {
+
+    background: #06283D;
+
+}
+
+
+
+/* =====================================================
+TABLE CARD
+===================================================== */
+
+.users-table-card {
+
+    border-radius: 12px;
+
+    border: 1px solid #E1E8F0;
+
+    overflow: hidden;
+
+}
+
+
+
+/* =====================================================
+TABLE STYLE
+===================================================== */
+
+.table {
+
+    margin-bottom: 0;
+
+}
+
+
+/* Table Header */
+
+.table thead {
+
+    background: #F4F7FB;
+
+}
+
+.table thead th {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+}
+
+
+/* Table Rows */
+
+.table tbody td {
+
+    font-size: 14px;
+
+    vertical-align: middle;
+
+}
+
+
+/* Row Hover */
+
+.table-hover tbody tr:hover {
+
+    background: #F9FBFD;
+
+}
+
+
+
+/* =====================================================
+ACTION BUTTONS
+===================================================== */
+
+.btn-warning {
+
+    border: none;
+
+}
+
+.btn-danger {
+
+    border: none;
+
+}
+
+
+
+/* =====================================================
+MODAL STYLE
+===================================================== */
+
+.modal-content {
+
+    border-radius: 12px;
+
+}
+
+
+/* Modal Header */
+
+.modal-header {
+
+    border-bottom: 1px solid #E1E8F0;
+
+}
+
+
+/* Modal Footer */
+
+.modal-footer {
+
+    border-top: 1px solid #E1E8F0;
+
+}
+
+
+/* Form Labels */
+
+.form-label {
+
+    font-weight: 500;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =====================================================
+FORM INPUTS
+===================================================== */
+
+.form-control,
+.form-select {
+
+    border-radius: 8px;
+
+}
+
+
+
+/* =====================================================
+MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+.manage-users h2 {
+
+    font-size: 18px;
+
+}
+
+
+.manage-users p {
+
+    font-size: 13px;
+
+}
+
+
+/* Improve modal spacing */
+
+.modal-body {
+
+    padding: 18px;
+
+}
+
+
+/* Improve button spacing */
+
+.btn {
+
+    font-size: 14px;
+
+}
+
+
+}

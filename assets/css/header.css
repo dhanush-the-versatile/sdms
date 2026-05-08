@@ -1,0 +1,444 @@
+/* ======================================
+GLOBAL PAGE LAYOUT
+====================================== */
+
+html,
+body {
+
+    height: 100%;
+
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(
+        135deg,
+        #f4f7fb,
+        #eef2f7
+    );
+
+    font-family:
+        'Segoe UI',
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+}
+
+
+
+/* ======================================
+PAGE CONTENT AREA
+====================================== */
+
+.page-container {
+
+    flex: 1;
+
+    padding: 20px;
+
+}
+
+
+
+/* ======================================
+HEADER (MODERN GRADIENT)
+====================================== */
+
+.main-header {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 24px;
+
+    background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb
+    );
+
+    border-bottom: none;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 6px 20px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* ======================================
+LEFT SECTION (LOGO)
+====================================== */
+
+.header-left {
+
+    display: flex;
+    align-items: center;
+
+}
+
+
+
+/* Logo Container */
+
+.logo-box {
+
+    display: flex;
+
+    align-items: center;
+
+    text-decoration: none;
+
+}
+
+
+
+/* Logo Image */
+
+.logo-img {
+
+    height: 44px;
+
+    width: auto;
+
+    margin-right: 12px;
+
+    transition: 0.3s ease;
+
+}
+
+
+
+/* Logo Hover Glow */
+
+.logo-box:hover .logo-img {
+
+    transform: scale(1.05);
+
+}
+
+
+
+/* Logo Text */
+
+.logo-text {
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    letter-spacing: 0.4px;
+
+}
+
+
+
+/* ======================================
+RIGHT SECTION
+====================================== */
+
+.header-right {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+
+
+/* ======================================
+PROFILE BUTTON
+====================================== */
+
+.profile-btn {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    border: none;
+
+    background: rgba(255,255,255,0.15);
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    padding: 7px 12px;
+
+    border-radius: 10px;
+
+    transition: 0.25s ease;
+
+    backdrop-filter: blur(6px);
+
+}
+
+
+
+/* Hover */
+
+.profile-btn:hover {
+
+    background: rgba(255,255,255,0.25);
+
+    transform: translateY(-1px);
+
+}
+
+
+
+/* Profile Icon */
+
+.profile-btn i {
+
+    font-size: 20px;
+
+    color: #ffffff;
+
+}
+
+
+
+/* Profile Text */
+
+.profile-text {
+
+    display: inline-block;
+
+}
+
+
+
+/* ======================================
+DROPDOWN MENU (MODERN)
+====================================== */
+
+.dropdown-menu {
+
+    border-radius: 14px;
+
+    border: none;
+
+    padding: 8px;
+
+    min-width: 200px;
+
+    box-shadow:
+
+        0 14px 30px rgba(0,0,0,0.18);
+
+}
+
+
+
+/* Dropdown Items */
+
+.dropdown-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 14px;
+
+    font-size: 14px;
+
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+
+}
+
+
+
+/* Hover */
+
+.dropdown-item:hover {
+
+    background: #f1f5f9;
+
+}
+
+
+
+/* Logout Item */
+
+.dropdown-item.text-danger {
+
+    color: #dc2626;
+
+}
+
+
+
+/* ======================================
+FOOTER (STICKY MODERN)
+====================================== */
+
+.main-footer {
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    border-top: 1px solid #e5e7eb;
+
+    padding: 14px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    color: #6b7280;
+
+    margin-top: auto;
+
+}
+
+
+
+/* Footer Icon */
+
+.main-footer i {
+
+    margin-right: 6px;
+
+    color: #2563eb;
+
+}
+
+
+
+/* ======================================
+MOBILE RESPONSIVENESS
+====================================== */
+
+@media (max-width: 768px) {
+
+
+
+.main-header {
+
+    padding: 10px 16px;
+
+}
+
+
+
+/* Logo */
+
+.logo-img {
+
+    height: 36px;
+
+}
+
+
+
+/* Hide text */
+
+.logo-text {
+
+    display: none;
+
+}
+
+
+
+/* Profile Text Hidden */
+
+.profile-text {
+
+    display: none;
+
+}
+
+
+
+/* Larger icon */
+
+.profile-btn i {
+
+    font-size: 22px;
+
+}
+
+
+
+/* Page padding */
+
+.page-container {
+
+    padding: 16px;
+
+}
+
+}
+
+
+
+/* ======================================
+SMALL MOBILE DEVICES
+====================================== */
+
+@media (max-width: 480px) {
+
+
+
+.logo-img {
+
+    height: 32px;
+
+}
+
+
+
+.profile-btn {
+
+    padding: 6px;
+
+}
+
+
+
+.dropdown-menu {
+
+    min-width: 170px;
+
+}
+
+}

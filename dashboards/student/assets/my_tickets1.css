@@ -1,0 +1,383 @@
+/* ======================================
+MY TICKETS PAGE BASE
+====================================== */
+
+.my-tickets-page {
+
+    padding-top: 8px;
+
+    animation: fadeSlide 0.4s ease;
+
+}
+
+
+
+/* ======================================
+TABLE CARD (GLASS STYLE)
+====================================== */
+
+.card {
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    border: 1px solid #E1E8F0;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f8fafc
+    );
+
+    box-shadow:
+        0 8px 22px rgba(0,0,0,0.06);
+
+    transition: 0.25s ease;
+
+}
+
+
+
+.card:hover {
+
+    box-shadow:
+        0 14px 32px rgba(0,0,0,0.12);
+
+}
+
+
+
+/* ======================================
+TABLE STYLE
+====================================== */
+
+.table {
+
+    font-size: 14px;
+
+    margin-bottom: 0;
+
+}
+
+
+
+/* Header Gradient */
+
+.table thead th {
+
+    font-weight: 600;
+
+    color: #1C2A39;
+
+    background: linear-gradient(
+        135deg,
+        #f1f5f9,
+        #e2e8f0
+    );
+
+    border-bottom: 1px solid #e5e7eb;
+
+}
+
+
+
+/* Row Styling */
+
+.table tbody td {
+
+    vertical-align: middle;
+
+}
+
+
+
+/* Row Hover Animation */
+
+.table-hover tbody tr {
+
+    transition: 0.25s ease;
+
+}
+
+
+
+.table-hover tbody tr:hover {
+
+    background: #f8fafc;
+
+    transform: scale(1.002);
+
+}
+
+
+
+/* ======================================
+STATUS BADGES (GRADIENT)
+====================================== */
+
+.badge {
+
+    font-size: 12px;
+
+    padding: 6px 12px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+}
+
+
+
+/* Pending */
+
+.badge.bg-warning {
+
+    background:
+    linear-gradient(
+        135deg,
+        #facc15,
+        #eab308
+    ) !important;
+
+}
+
+
+
+/* Approved */
+
+.badge.bg-primary {
+
+    background:
+    linear-gradient(
+        135deg,
+        #3b82f6,
+        #2563eb
+    ) !important;
+
+}
+
+
+
+/* Closed */
+
+.badge.bg-success {
+
+    background:
+    linear-gradient(
+        135deg,
+        #22c55e,
+        #16a34a
+    ) !important;
+
+}
+
+
+
+/* Rejected */
+
+.badge.bg-danger {
+
+    background:
+    linear-gradient(
+        135deg,
+        #ef4444,
+        #dc2626
+    ) !important;
+
+}
+
+
+
+/* ======================================
+ACTION BUTTONS
+====================================== */
+
+.btn-outline-primary {
+
+    border-radius: 10px;
+
+    padding: 6px 10px;
+
+    transition: 0.25s ease;
+
+}
+
+
+
+.btn-outline-primary:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 14px rgba(59,130,246,0.25);
+
+}
+
+
+
+/* ======================================
+MODAL STYLING
+====================================== */
+
+.modal-content {
+
+    border-radius: 16px;
+
+    border: none;
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.18);
+
+}
+
+
+
+.modal-header {
+
+    border-bottom: 1px solid #e5e7eb;
+
+    background: linear-gradient(
+        135deg,
+        #f8fafc,
+        #f1f5f9
+    );
+
+}
+
+
+
+.modal-title {
+
+    font-weight: 600;
+
+}
+
+
+
+.modal-body p {
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+
+}
+
+
+
+/* ======================================
+EMPTY STATE
+====================================== */
+
+.text-muted i {
+
+    opacity: 0.6;
+
+}
+
+
+
+/* ======================================
+ANIMATION
+====================================== */
+
+@keyframes fadeSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(10px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+/* ======================================
+MOBILE RESPONSIVENESS
+====================================== */
+
+@media (max-width: 768px) {
+
+
+
+.table {
+
+    font-size: 13px;
+
+}
+
+
+
+/* Scroll Optimization */
+
+.table-responsive {
+
+    border-radius: 12px;
+
+}
+
+
+
+/* Modal Mobile */
+
+.modal-dialog {
+
+    margin: 12px;
+
+}
+
+
+
+}
+
+
+
+/* ======================================
+SMALL MOBILE DEVICES
+====================================== */
+
+@media (max-width: 480px) {
+
+
+
+.table {
+
+    font-size: 12.5px;
+
+}
+
+
+
+/* Button Resize */
+
+.btn-outline-primary {
+
+    padding: 5px 8px;
+
+}
+
+
+
+/* Modal Text */
+
+.modal-body p {
+
+    font-size: 13px;
+
+}
+
+
+
+}
