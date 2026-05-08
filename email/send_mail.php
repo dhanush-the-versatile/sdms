@@ -42,7 +42,7 @@ function sendEmail(
             "dean.iic@college_name.edu.in";
 
         $mail->Password =
-            "vbuf rran osmk lbtq";
+            "your app password";
 
         $mail->SMTPSecure = 'tls';
 
