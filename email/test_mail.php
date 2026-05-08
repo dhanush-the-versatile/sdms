@@ -7,7 +7,7 @@ require_once "send_mail.php";
 
 
 $to_email =
-"amaradhanushkumar@gmail.com";
+"YOUR_MAIL_HERE";
 
 $to_name =
 "Test User";
